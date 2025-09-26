@@ -5,7 +5,7 @@ const fs = require('fs');
 const crypto = require('crypto');
 
 const app = express();
-const PORT = 3000;
+const PORT = 3001;
 
 // Uploads klasörünü oluştur (yoksa)
 const uploadsDir = './uploads';
